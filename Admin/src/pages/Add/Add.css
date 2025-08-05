@@ -1,0 +1,49 @@
+.add {
+  width: 70%;
+  margin-top: 50px;
+  margin-left: max(5vw, 40px);
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: rgb(79, 78, 78);
+}
+.add-image img {
+  width: 120px;
+}
+.name,
+.description,
+button {
+  width: max(40%, 280px);
+}
+input,
+textarea,
+select,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+.category,
+.price {
+  min-width: 130px;
+  flex: 1;
+}
+.category-price {
+  width: max(40%, 10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.add-button {
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+@media (max-width: 764px) {
+  .category-price {
+    gap: 20px;
+  }
+}

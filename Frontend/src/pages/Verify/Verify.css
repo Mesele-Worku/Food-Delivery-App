@@ -1,0 +1,18 @@
+.verify {
+  height: 25vh;
+  display: grid;
+}
+.spinner {
+  width: 100px;
+  height: 100px;
+  place-self: center;
+  border: 5px solid rgb(222, 218, 218);
+  border-radius: 50%;
+  border-top-color: tomato;
+  animation: rotate 1s infinite;
+}
+ @keyframes rotate {
+    100% {
+      transform: rotate(360deg);
+    }
+  }

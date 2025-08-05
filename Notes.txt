@@ -1,0 +1,9 @@
+Procedures to Build A Backend part
+1. create the folder structure
+2. create a server
+3. setup the mongodb from mongodb atlas
+4. Back to Vscode and write a database connection connectDB() inside db.js under config folder
+5. add foodModel
+6. add foodController
+7. add foodRoute
+8. add foodRoute as api-endpoint inside server.js
